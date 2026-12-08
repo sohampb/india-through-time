@@ -143,8 +143,10 @@ button:focus-visible, select:focus-visible {
 
 .viewer {
   --split: 50%;
+  --reveal: 0%;
   position: relative;
   isolation: isolate;
+  overflow: hidden;
   aspect-ratio: 16 / 9;
   background: #362d24;
 }
@@ -160,6 +162,14 @@ button:focus-visible, select:focus-visible {
 }
 
 .earlier { clip-path: inset(0 calc(100% - var(--split)) 0 0); }
+
+.modern { clip-path: inset(0 0 calc(100% - var(--reveal)) 0); }
+
+.historical-ui {
+  position: absolute;
+  inset: var(--reveal) 0 0;
+  overflow: hidden;
+}
 
 .year {
   position: absolute;
@@ -209,7 +219,7 @@ button:focus-visible, select:focus-visible {
   box-shadow: 0 2px 12px #211c1770;
 }
 
-.viewer:focus-within .handle {
+#position:focus-visible + .divider .handle {
   outline: 3px solid #211c17;
   outline-offset: 3px;
 }
@@ -225,6 +235,49 @@ button:focus-visible, select:focus-visible {
   opacity: 0;
   cursor: ew-resize;
   touch-action: pan-y;
+}
+
+.modern-divider {
+  position: absolute;
+  inset: var(--reveal) 0 auto;
+  height: 2px;
+  background: #fff7ea;
+  box-shadow: 0 0 6px #211c1780;
+  pointer-events: none;
+}
+
+.modern-control {
+  position: absolute;
+  top: clamp(1.375rem, var(--reveal), 100% - 1.375rem);
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  min-height: 2.75rem;
+  padding: 0.35rem 0.65rem;
+  border: 1px solid #fff7ea;
+  border-radius: 2rem;
+  background: var(--accent);
+  color: #fff7ea;
+  box-shadow: 0 2px 12px #211c1770;
+  font: bold 1rem var(--display);
+}
+
+.modern-control:focus-within {
+  outline: 3px solid #fff7ea;
+  outline-offset: 2px;
+}
+
+#modern-position {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: ns-resize;
+  touch-action: none;
 }
 
 figcaption {
@@ -264,7 +317,8 @@ h2 { margin: 0; font: 1.8rem/1.12 var(--display); letter-spacing: -0.03em; }
 }
 
 @media (forced-colors: active) {
-  .divider::before { background: CanvasText; }
-  .handle { background: Canvas; color: CanvasText; border-color: CanvasText; }
-  .viewer:focus-within .handle { outline-color: Highlight; }
+  .divider::before, .modern-divider { background: CanvasText; }
+  .handle, .modern-control { background: Canvas; color: CanvasText; border-color: CanvasText; }
+  #position:focus-visible + .divider .handle,
+  .modern-control:focus-within { outline-color: Highlight; }
 }

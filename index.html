@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Compare paired views of the Indian subcontinent in 1765 and 1857.">
-  <title>India Through Time · 1765–1857</title>
+  <meta name="description" content="Compare three eras of the Indian subcontinent, from 1765 to 2026.">
+  <title>India Through Time · 1765–2026</title>
   <link rel="stylesheet" href="styles.css">
   <script src="scenes.js" defer></script>
   <script src="app.js" defer></script>
@@ -13,14 +13,14 @@
   <header class="masthead">
     <div class="shell masthead-inner">
       <span class="wordmark">India Through Time</span>
-      <span class="masthead-dates">1765 <span aria-hidden="true">—</span> 1857</span>
+      <span class="masthead-dates">1765 <span aria-hidden="true">—</span> 2026</span>
     </div>
   </header>
 
   <main>
     <div class="shell intro">
-      <h1>One place, two eras.</h1>
-      <p>Explore 92 years of change across the Indian subcontinent.</p>
+      <h1>One place, three eras.</h1>
+      <p>Explore 15 scenes across the Indian subcontinent, from 1765 to the present.</p>
     </div>
 
     <div class="exhibit">
@@ -40,18 +40,29 @@
         <div class="viewer" id="viewer">
           <img id="image-later" class="layer" alt="" draggable="false">
           <img id="image-earlier" class="layer earlier" alt="" draggable="false">
-          <span class="year year-earlier" aria-hidden="true">1765</span>
-          <span class="year year-later" aria-hidden="true">1857</span>
-          <div class="divider" aria-hidden="true">
-            <span class="handle">
-              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5">
-                <path d="m9 7-5 5 5 5m6-10 5 5-5 5"/>
-              </svg>
-            </span>
+          <img id="image-modern" class="layer modern" alt="" draggable="false">
+          <div class="historical-ui" id="historical-ui">
+            <span class="year year-earlier" aria-hidden="true">1765</span>
+            <span class="year year-later" aria-hidden="true">1857</span>
+            <input id="position" type="range" min="0" max="100" value="50" aria-label="Compare 1765 and 1857" aria-describedby="slider-help">
+            <div class="divider" aria-hidden="true">
+              <span class="handle">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="m9 7-5 5 5 5m6-10 5 5-5 5"/>
+                </svg>
+              </span>
+            </div>
           </div>
-          <input id="position" type="range" min="0" max="100" value="50" aria-label="Compare years" aria-describedby="slider-help">
+          <div class="modern-divider" aria-hidden="true"></div>
+          <div class="modern-control">
+            <span id="modern-year" aria-hidden="true"></span>
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <path d="m7 9 5-5 5 5M7 15l5 5 5-5"/>
+            </svg>
+            <input id="modern-position" type="range" min="0" max="100" value="0" aria-orientation="vertical" aria-label="Reveal the modern view" aria-describedby="slider-help">
+          </div>
         </div>
-        <figcaption class="shell" id="slider-help">Drag the divider to compare. You can also use the arrow keys.</figcaption>
+        <figcaption class="shell" id="slider-help">Drag sideways to compare 1765 and 1857. Pull the modern year down to reveal it, or use the arrow keys on either control.</figcaption>
       </figure>
 
       <section class="shell scene-note" aria-labelledby="scene-title" aria-live="polite">
@@ -63,7 +74,7 @@
         </div>
       </section>
     </div>
-    <noscript><p class="shell">Enable JavaScript to select scenes and use the comparison slider.</p></noscript>
+    <noscript><p class="shell">Enable JavaScript to select scenes and use the comparison sliders.</p></noscript>
   </main>
 </body>
 </html>

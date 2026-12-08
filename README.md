@@ -1,10 +1,10 @@
 # India Through Time
 
-A static image comparison site covering 15 paired scenes from 1765 and 1857. Each scene pairs two short historical notes, set in December 1765 and December 1857. The notes use details in the supplied images to evoke the period and draw on the sources below for historical context. The figures in the images and their possible reactions are interpretive, while named events and changes of rule provide the chronology.
+A static comparison site covering 15 scenes in 1765, 1857 and the modern era. The modern Hindustan image is dated 2006 in the supplied filename. The other modern images are dated 2026. Each scene pairs two short historical notes, set in December 1765 and December 1857. The notes use details in the supplied images to evoke the period and draw on the sources below for historical context. The figures in the images and their possible reactions are interpretive, while named events and changes of rule provide the chronology.
 
 Open `index.html` in a browser. No build or dependencies are required. To run over HTTP, use `python3 -m http.server 8000` from the repository and open `http://localhost:8000`.
 
-Choose a scene from the dropdown or browse with Previous and Next. Drag the divider or focus it and use the arrow keys. Home and End show each year in full.
+Choose a scene from the dropdown or browse with Previous and Next. Drag the divider sideways to compare 1765 and 1857, and pull the modern year downward to reveal the third image. Both controls work with the arrow keys, Home and End.
 
 ## Historical sources
 
