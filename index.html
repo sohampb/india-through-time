@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Compare paired views of the Indian subcontinent in 1765 and 1857.">
+  <title>India Through Time · 1765–1857</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="scenes.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <span class="wordmark">India Through Time</span>
+      <span class="masthead-dates">1765 <span aria-hidden="true">—</span> 1857</span>
+    </div>
+  </header>
+
+  <main class="shell">
+    <div class="intro">
+      <h1>One place, two eras.</h1>
+      <p>Explore 92 years of change across the Indian subcontinent.</p>
+    </div>
+
+    <div class="exhibit">
+      <div class="controls">
+        <label for="scene-select">Choose a scene</label>
+        <div class="select-wrap"><select id="scene-select"></select></div>
+        <div class="scene-nav">
+          <button id="previous" type="button" aria-label="Previous scene">Previous</button>
+          <span id="scene-count"></span>
+          <button id="next" type="button" aria-label="Next scene">Next</button>
+        </div>
+      </div>
+
+      <figure class="comparison">
+        <div class="viewer" id="viewer">
+          <img id="image-later" class="layer" alt="" draggable="false">
+          <img id="image-earlier" class="layer earlier" alt="" draggable="false">
+          <span class="year year-earlier" aria-hidden="true">1765</span>
+          <span class="year year-later" aria-hidden="true">1857</span>
+          <div class="divider" aria-hidden="true">
+            <span class="handle">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="m9 7-5 5 5 5m6-10 5 5-5 5"/>
+              </svg>
+            </span>
+          </div>
+          <input id="position" type="range" min="0" max="100" value="50" aria-label="Compare years" aria-describedby="slider-help">
+        </div>
+        <figcaption id="slider-help">Drag the divider to compare. You can also use the arrow keys.</figcaption>
+      </figure>
+
+      <section class="scene-note" aria-labelledby="scene-title" aria-live="polite">
+        <p class="note-label">What changed</p>
+        <h2 id="scene-title"></h2>
+        <p id="scene-note"></p>
+      </section>
+    </div>
+    <noscript><p>Enable JavaScript to select scenes and use the comparison slider.</p></noscript>
+  </main>
+</body>
+</html>

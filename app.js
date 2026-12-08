@@ -1,0 +1,72 @@
+const select = document.querySelector('#scene-select');
+const viewer = document.querySelector('#viewer');
+const slider = document.querySelector('#position');
+const earlier = document.querySelector('#image-earlier');
+const later = document.querySelector('#image-later');
+const title = document.querySelector('#scene-title');
+const note = document.querySelector('#scene-note');
+const count = document.querySelector('#scene-count');
+const previous = document.querySelector('#previous');
+const next = document.querySelector('#next');
+
+for (const [index, scene] of scenes.entries()) {
+  select.add(new Option(scene.title, index));
+}
+
+function updateSlider() {
+  const left = Number(slider.value);
+  viewer.style.setProperty('--split', left + '%');
+  viewer.querySelector('.year-earlier').hidden = left < 20;
+  viewer.querySelector('.year-later').hidden = left > 80;
+  slider.setAttribute('aria-valuetext', left + '% 1765, ' + (100 - left) + '% 1857');
+}
+
+function setScene(index) {
+  const scene = scenes[index];
+  select.value = index;
+  earlier.src = 'images/' + encodeURIComponent(scene.file + ' 1765.jpg');
+  later.src = 'images/' + encodeURIComponent(scene.file + ' 1857.jpg');
+  earlier.alt = '1765. ' + scene.earlier;
+  later.alt = '1857. ' + scene.later;
+  title.textContent = scene.title;
+  note.textContent = scene.note;
+  count.textContent = (index + 1) + ' of ' + scenes.length;
+  slider.value = 50;
+  updateSlider();
+}
+
+function stepScene(direction) {
+  setScene((Number(select.value) + direction + scenes.length) % scenes.length);
+}
+
+function moveDivider(event) {
+  const bounds = slider.getBoundingClientRect();
+  slider.value = Math.round((event.clientX - bounds.left) / bounds.width * 100);
+  updateSlider();
+}
+
+slider.addEventListener('pointerdown', (event) => {
+  if (!event.isPrimary || event.button !== 0) return;
+  event.preventDefault();
+  slider.focus({ preventScroll: true });
+  slider.setPointerCapture(event.pointerId);
+  moveDivider(event);
+});
+slider.addEventListener('pointermove', (event) => {
+  if (slider.hasPointerCapture(event.pointerId)) moveDivider(event);
+});
+slider.addEventListener('pointerup', (event) => {
+  if (slider.hasPointerCapture(event.pointerId)) moveDivider(event);
+});
+slider.addEventListener('keydown', (event) => {
+  if (event.key !== 'Home' && event.key !== 'End') return;
+  event.preventDefault();
+  slider.value = event.key === 'Home' ? slider.min : slider.max;
+  updateSlider();
+});
+slider.addEventListener('input', updateSlider);
+select.addEventListener('change', () => setScene(Number(select.value)));
+previous.addEventListener('click', () => stepScene(-1));
+next.addEventListener('click', () => stepScene(1));
+
+setScene(0);
