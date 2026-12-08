@@ -46,11 +46,11 @@ button, select, input { touch-action: manipulation; }
   font-weight: 650;
 }
 
-.intro { padding-block: clamp(2.25rem, 6vw, 5.25rem) clamp(1.65rem, 4vw, 3.5rem); }
+.intro { padding-block: clamp(1.7rem, 3.5vw, 3rem) 1.25rem; }
 
 h1 {
   margin: 0 0 0.55rem;
-  font: clamp(2.9rem, 6.6vw, 6.25rem)/0.99 var(--display);
+  font: clamp(2.9rem, 5vw, 5rem)/0.99 var(--display);
   letter-spacing: -0.065em;
 }
 
@@ -61,19 +61,16 @@ h1 {
 }
 
 .exhibit {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(16rem, 21rem);
-  grid-template-rows: auto 1fr;
-  align-items: start;
-  gap: 1.5rem clamp(1.5rem, 3vw, 3rem);
   padding-bottom: 3rem;
 }
 
 .controls {
-  grid-column: 2;
-  grid-row: 1;
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-block: 0.85rem 1rem;
   border-top: 2px solid var(--accent);
-  padding-top: 1.2rem;
 }
 
 .controls label, .note-label {
@@ -85,7 +82,8 @@ h1 {
   text-transform: uppercase;
 }
 
-.select-wrap { position: relative; margin-top: 0.75rem; }
+.scene-picker { width: min(100%, 23rem); }
+.select-wrap { position: relative; margin-top: 0.45rem; }
 
 .select-wrap::after {
   content: '';
@@ -117,7 +115,6 @@ select {
   justify-content: space-between;
   align-items: center;
   gap: 0.5rem;
-  margin-top: 0.6rem;
   color: var(--muted);
   font-size: 0.875rem;
 }
@@ -141,8 +138,6 @@ button:focus-visible, select:focus-visible {
 }
 
 .comparison {
-  grid-column: 1;
-  grid-row: 1 / 3;
   margin: 0;
 }
 
@@ -152,7 +147,6 @@ button:focus-visible, select:focus-visible {
   isolation: isolate;
   aspect-ratio: 16 / 9;
   background: #362d24;
-  border-radius: 0.4rem;
 }
 
 .layer {
@@ -162,7 +156,6 @@ button:focus-visible, select:focus-visible {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  border-radius: inherit;
   user-select: none;
 }
 
@@ -231,7 +224,7 @@ button:focus-visible, select:focus-visible {
   margin: 0;
   opacity: 0;
   cursor: ew-resize;
-  touch-action: none;
+  touch-action: pan-y;
 }
 
 figcaption {
@@ -241,9 +234,8 @@ figcaption {
 }
 
 .scene-note {
-  grid-column: 2;
-  grid-row: 2;
-  padding: 1.2rem 1.25rem 1.35rem;
+  margin-top: 1.5rem;
+  padding: 1.2rem clamp(1.25rem, 3vw, 2.5rem) 1.5rem;
   background: var(--panel);
   border: 1px solid var(--rule);
   border-radius: 0.25rem;
@@ -251,13 +243,24 @@ figcaption {
 
 .note-label { margin: 0 0 0.6rem; }
 h2 { margin: 0; font: 1.8rem/1.12 var(--display); letter-spacing: -0.03em; }
-.era-note { margin: 0.7rem 0 0; color: var(--muted); line-height: 1.6; }
-.era-note strong { color: var(--ink); }
+.era-notes {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem clamp(1.25rem, 4vw, 3.5rem);
+  margin-top: 0.9rem;
+}
+
+.era-note { margin: 0; max-width: 65ch; color: var(--muted); line-height: 1.6; }
+.era-note strong { display: block; margin-bottom: 0.2rem; color: var(--ink); }
 
 @media (max-width: 54rem) {
-  .shell { width: min(100% - 2rem, 42rem); }
-  .exhibit { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto; gap: 1.15rem; }
-  .controls, .comparison, .scene-note { grid-column: 1; grid-row: auto; }
+  .shell { width: calc(100% - 2rem); }
+}
+
+@media (max-width: 38rem) {
+  .controls { flex-direction: column; align-items: stretch; gap: 0.35rem; padding-bottom: 0.55rem; }
+  .scene-picker { width: 100%; }
+  .era-notes { grid-template-columns: minmax(0, 1fr); }
 }
 
 @media (forced-colors: active) {

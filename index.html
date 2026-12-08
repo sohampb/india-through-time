@@ -17,16 +17,18 @@
     </div>
   </header>
 
-  <main class="shell">
-    <div class="intro">
+  <main>
+    <div class="shell intro">
       <h1>One place, two eras.</h1>
       <p>Explore 92 years of change across the Indian subcontinent.</p>
     </div>
 
     <div class="exhibit">
-      <div class="controls">
-        <label for="scene-select">Choose a scene</label>
-        <div class="select-wrap"><select id="scene-select"></select></div>
+      <div class="shell controls">
+        <div class="scene-picker">
+          <label for="scene-select">Choose a scene</label>
+          <div class="select-wrap"><select id="scene-select"></select></div>
+        </div>
         <div class="scene-nav">
           <button id="previous" type="button" aria-label="Previous scene">Previous</button>
           <span id="scene-count"></span>
@@ -49,17 +51,19 @@
           </div>
           <input id="position" type="range" min="0" max="100" value="50" aria-label="Compare years" aria-describedby="slider-help">
         </div>
-        <figcaption id="slider-help">Drag the divider to compare. You can also use the arrow keys.</figcaption>
+        <figcaption class="shell" id="slider-help">Drag the divider to compare. You can also use the arrow keys.</figcaption>
       </figure>
 
-      <section class="scene-note" aria-labelledby="scene-title" aria-live="polite">
+      <section class="shell scene-note" aria-labelledby="scene-title" aria-live="polite">
         <p class="note-label">What changed</p>
         <h2 id="scene-title"></h2>
-        <p class="era-note"><strong>December 1765</strong> <span id="note-earlier"></span></p>
-        <p class="era-note"><strong>December 1857</strong> <span id="note-later"></span></p>
+        <div class="era-notes">
+          <p class="era-note"><strong>December 1765</strong> <span id="note-earlier"></span></p>
+          <p class="era-note"><strong>December 1857</strong> <span id="note-later"></span></p>
+        </div>
       </section>
     </div>
-    <noscript><p>Enable JavaScript to select scenes and use the comparison slider.</p></noscript>
+    <noscript><p class="shell">Enable JavaScript to select scenes and use the comparison slider.</p></noscript>
   </main>
 </body>
 </html>
