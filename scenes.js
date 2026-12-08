@@ -4,119 +4,119 @@ const scenes = [
     title: 'Calcutta · Waterfront',
     earlier: 'Sailing boats pass a riverside fort with scaffolding along the wall.',
     later: 'A paddle steamer passes sailing boats, piers and the fort.',
-    earlierNote: 'On the Hooghly, boatmen read the tide and carried Bengal’s goods under sail. That August, the East India Company had gained the right to collect Bengal’s revenues. The merchants behind the fort could now draw income from the country that supplied their cargo.',
-    laterNote: 'A paddle steamer breaks the line of sails. The Company needed steadier passage for officials and stores, and regular steam service upriver had begun in 1834. The larger port still depended on crews in country boats to carry cargo between ship and shore.'
+    earlierNote: 'A brown sail bellies over a boat piled with cargo. Behind it, scaffolding clings to the Company’s new fort. Only in August, at Allahabad, Shah Alam II had granted these merchants the right to collect revenues in Bengal, Bihar and Orissa. In the months ahead, the Company would collect through Indian officials, whose familiar faces could make the change of master seem slight. To the boatman, the immediate business was still the tide.',
+    laterNote: 'Smoke hangs over the Hooghly. A paddle steamer shares the water with the old cargo boats, nearly a quarter-century after the Company began regular steam runs upriver to carry officials and stores. The river still makes a living for its boatmen. It has also become an artery of the Company’s war. After a summer when frightened Europeans took refuge aboard ships, Lord Canning still governs from Calcutta. In 1858 the Crown will take over, and the steamers will keep running.'
   },
   {
     file: 'calcutta 1',
     title: 'Calcutta · Avenue',
     earlier: 'People, bullock carts and a palanquin travel past colonnades and scaffolding.',
     later: 'Horse-drawn carriages pass completed buildings and street lamps.',
-    earlierNote: 'Scaffolding rises beside the open ground. A new Fort William was taking shape, and clearing land around it displaced villages as the Company’s town spread south. Palanquin bearers and bullock carts carried people and goods through a landscape being redrawn for defence.',
-    laterNote: 'Tall façades and lamps line the avenue. The Company’s capital drew clerks, traders and labourers, and a growing city needed better streets for its traffic. Carriages roll past a palanquin whose bearers still carry its passenger on foot.'
+    earlierNote: 'The men beneath the colonnade have the shade. The palanquin bearers have the road. Around the unfinished Fort William, the Company is clearing ground so no building can shelter an attacker. Calcutta has already been lost and retaken once. In 1766 the General Hospital will move south as the European quarter spreads towards Chowringhee. For the people displaced by the works, the making of a safer city means finding somewhere else to live.',
+    laterNote: 'The scaffolds have given way to façades and lamps. Carriages and palanquins share the avenue that grew as the Company’s capital drew clerks, merchants and labourers. This June, rumours of an advance from Barrackpore sent people scrambling for the fort and the river. Canning still governs from this city. Within a year he will be the Crown’s first viceroy. A man can hire a carriage on this street again, though he may remember how hard it was to find one that Sunday.'
   },
   {
     file: 'calcutta 3',
     title: 'Calcutta · Market',
     earlier: 'Vendors display textiles and baskets of produce in a crowded street.',
     later: 'People gather near textile crates and shopfronts along a paved street.',
-    earlierNote: 'Cloth spills from the stalls. Bengal’s handloom weavers supplied buyers across the seas, and merchants and brokers connected village looms to the Company’s ships. In the bazaar, fortunes made far away began with a length of cloth passing from one hand to another.',
-    laterNote: 'A crate marked ‘Manchester Cotton Pieces’ sits among the folded cloth. Mechanised British mills could sell cottons cheaply in a market under Company rule. Bengal’s weavers still had customers, but imported cloth narrowed the living many families could earn at the loom.'
+    earlierNote: 'A trader bends over his ledger while a length of cloth hangs above the crowd. The Company’s ships owe much of their cargo to people working handlooms far from this street. Bengal’s cloth has buyers across the seas. Now that the Company can collect the province’s taxes, revenue can help pay for what it buys. In the coming trading seasons a merchant will still bargain for a bolt of cotton, with the weight of a government behind his side of the bargain.',
+    laterNote: 'Read the crate at the left. Manchester has arrived in a market that once sent its cottons to Britain. Mechanised mills have spent decades cutting the cost of cloth, and an imported bolt can mean a bargain for a shopper and a lost sale for a weaver. The stalls are still open after the year’s alarms, and the Company still rules Bengal. Next year the Crown will take its place. The people who live by their looms will still have to find a buyer.'
   },
   {
     file: 'allahabad',
     title: 'Allahabad',
     earlier: 'Red-coated men walk down an unpaved lane toward an arched gateway.',
     later: 'People pass shop signs, raised pavements and a drain on the same lane.',
-    earlierNote: 'Bullock carts and pilgrims shared roads to the meeting of the Ganga and Yamuna. After the Company’s victory at Buxar, Shah Alam II settled at Allahabad and granted it the right to collect Bengal’s revenues. The red coats in the lane hint at where power was passing.',
-    laterNote: 'The street is paved in the later view, but its order comes after a brutal year. Maulvi Liaquat Ali led the June rising, and the Company held the fort and retook the town. British reprisals fell on civilians in the city and surrounding villages.'
+    earlierNote: 'Three red coats pass under the carved balconies. Near the junction of the Ganga and Yamuna, the defeated Mughal emperor has found a place to live. In August, Shah Alam II turned over the eastern provinces’ revenues to the Company in the settlement that followed Buxar. In the coming months he will keep his court here, far from Delhi, while the Company begins spending the income his seal has given it. He keeps the title of emperor. Anyone watching the lane can see whose soldiers walk it.',
+    laterNote: 'A woman and children walk past the open drain. In June, Maulvi Liaquat Ali led a rising here while the Company held the fort. Its troops retook the town, and reprisals fell on people in the streets and villages around it. The merchants who once sought a grant from a Mughal emperor now command the crossing. In November 1858, Canning will proclaim the Queen’s rule at Allahabad. There will be ceremony again in this city, within a short walk of people who have someone to mourn.'
   },
   {
     file: 'bangalore',
     title: 'Bangalore',
     earlier: 'A busy market with tiled roofs and bullock carts leads to a temple gateway.',
     later: 'More buildings flank the market and dot the hillside behind the temple.',
-    earlierNote: 'Under Haidar Ali, Bangalore’s fort mattered to a Mysore kingdom growing in power. Outside its walls, traders spread grain and woven cloth beneath tiled roofs. Bullocks shouldered the work of bringing the countryside into town.',
-    laterNote: 'The market thickens and roofs spread up the hillside. The British cantonment, founded in 1809, brought soldiers and workers. When British officials took over Mysore’s administration in 1831, their offices brought more people and business. The old market still moved at the pace of a bullock cart.'
+    earlierNote: 'Cloth hangs from the eaves, and a bullock lowers its head in the dust. Behind this market is one of Haidar Ali’s strongholds. He runs Mysore in the name of a Wodeyar king. Within two years the Nizam and the Company will take the field against him, before the Nizam changes sides. For the trader weighing out grain by the road, every change of alliance raises a practical question. Who will be coming to buy, and who will come to requisition?',
+    laterNote: 'The market has climbed the hillside. The Company took Bangalore’s fort from Tipu in 1791, and the cantonment built after his death drew soldiers, servants and shopkeepers. Now Commissioner Mark Cubbon governs Mysore on the Company’s behalf, while the Wodeyar king retains his throne. The news of rebellion has come from the north. Here, the vegetable seller still has customers. The Crown takes over the Company’s authority next year, and a railway to Bangalore will be sanctioned in 1858. For now the carts still hold the road.'
   },
   {
     file: 'bhopal',
     title: 'Bhopal',
     earlier: 'A scattered lakeside settlement sits below a hilltop fort.',
     later: 'Buildings cluster along the lake, with an ornate façade and a busier road.',
-    earlierNote: 'Under Nawab Faiz Muhammad Khan, the town gathered between fort and lake. Boats crossed the water, and pack animals carried goods through the hills. Seen from above, the houses occupy only a small part of the shore.',
-    laterNote: 'The shoreline has filled with masonry and market traffic, the visible life of a princely capital. An 1818 treaty tied Bhopal to the Company. Regent Sikandar Begum upheld that alliance during the uprising, even as some of her own subjects rose against the British.'
+    earlierNote: 'Below the fort, a few boats disturb the lake. Faiz Muhammad Khan is nawab, and the small state has had some respite since the Maratha defeat at Panipat. A demand for Maratha tribute will reach Bhopal in 1766. Seen from the rise, the cattle and scattered roofs seem far removed from those negotiations. Yet the money that buys another season of peace has to come from somewhere, and much of the country that must furnish it lies in plain sight.',
+    laterNote: 'The lake has acquired a busy shore, with carts and people pressed between the water and the city. The treaty of 1818 made Bhopal a Company ally. This year Sikandar Begum, ruling as regent for her daughter Shah Jahan, stood by that alliance even as some of her subjects rebelled. A British family given shelter and a Bhopali family with a son in revolt would remember the same year differently. In 1860 the British will recognise Sikandar as ruler in her own right.'
   },
   {
     file: 'bombay',
     title: 'Bombay',
     earlier: 'People move cargo along an unpaved port street with ships beyond.',
     later: 'Merchant signs hang above a paved street full of carts and bales.',
-    earlierNote: 'The Company held the island port, where Parsi and Gujarati merchants helped link Bombay to the Arabian Sea trade. Dockworkers, carters and sailors moved goods between ships and stalls. A bale’s journey depended on tide, wind and the strength of the people who carried it.',
-    laterNote: 'More bales, taller warehouses and more hands crowd the port. Cotton exports drew merchants and workers, and the railway to Thane, open since 1853, began to link Bombay to inland markets. The bullock in the street still had the last stretch to walk.'
+    earlierNote: 'A loaded bullock threads its way between the bales and the harbour. It is a Company port, but much of its skill lies in Indian hands. The Parsi shipwright Lowji Wadia helped make Bombay a place that could build the ships it traded from, and a new dock was completed this year. In 1766, two sons of the Maratha admiral Tulaji Angre will seek refuge here. The men who govern the island will fret over how long they can afford to shelter them.',
+    laterNote: 'Merchant signs hang over a street crowded with cotton bales. The little island port has become a city that draws workers and traders from Gujarat and the Konkan. Trains have run to Thane since 1853. In October, after the police uncovered what they called a sepoy plot, two soldiers were executed. December belongs to the Company’s governor, Lord Elphinstone, even as prosperity and fear share the street. The Crown takes over next year. Soon the American Civil War will send the price of Bombay’s cotton soaring.'
   },
   {
     file: 'delhi',
     title: 'Delhi',
     earlier: 'Vendors and pedestrians occupy a lane with a red gateway in the distance.',
     later: 'Rubble and boarded buildings flank a much quieter lane.',
-    earlierNote: 'The Red Fort still stood at the end of streets worked by artisans and traders. After Afghan invasions, the Mughal emperor Shah Alam II was at Allahabad, and the Rohilla leader Najib ud-Daula held power in Delhi. Goods still came to market on foot and by cart.',
-    laterNote: 'The boarded shops and rubble are the aftermath of a siege. Rebels rallied around Bahadur Shah Zafar, and Company forces retook Delhi in September with heavy artillery. Killings, expulsions and flight emptied neighbourhoods. In the quiet of this street, the missing people are the hardest thing to see.'
+    earlierNote: 'A vendor has set out his goods, and the Red Fort still closes the street. Delhi has survived Afghan invasion, but its emperor, Shah Alam II, now keeps court at Allahabad. The Rohilla commander Najib ud-Daula holds power here. In two years Ahmad Shah Abdali will return to Punjab, and only in 1772 will Shah Alam come home under Maratha protection. For now the shutters are open. After what Delhi has already endured, that is a kind of good fortune.',
+    laterNote: 'Count the open shops. In May, rebels had brought their cause to Bahadur Shah Zafar, the heir of emperors whose power had dwindled through Afghan invasions, Maratha ascendancy and half a century under British protection. The Company retook Delhi in September. Its troops hold the city, and killings, expulsions and flight have emptied whole streets. In January Zafar will be tried in his own fort, then sent into exile in Rangoon. The man beside the rubble is still here. So many others are gone.'
   },
   {
     file: 'goa',
     title: 'Goa',
     earlier: 'A dirt street and balconied buildings lead toward a twin-towered church.',
     later: 'The same church and street frame a shop sign, pedestrians and a cart.',
-    earlierNote: 'The church towers rose over a Portuguese colony. Goan households, vendors and clergy shared streets where a basket on the head or a cart did the work of transport. Old Goa, the seat of government, was already in decline.',
-    laterNote: 'The church holds its place in the view, though the centre of government had moved. As Old Goa declined, Portuguese officials made Panjim the capital in 1843, shifting administrative work and settlement toward the riverfront there. In this street, the basket and cart still set the pace.'
+    earlierNote: 'A woman carries a basket towards a church with two white towers. Portuguese Goa is spreading inland, having recently acquired Ponda and territory from the rulers of Sonda. Its old capital is already dwindling, and the viceroy has moved his residence to Panjim. In the years ahead, government will gather more firmly around that river town. The distance between a church door and a market stall can feel like the whole world, even as the colony is changing shape beyond them.',
+    laterNote: 'The white towers are still there. The Portuguese are still in power, though their capital has moved to Panjim and their territory now includes the inland New Conquests. In Satari, Dipaji Rane’s rising against new restrictions and levies is a fresh memory. Here a shop is open and a cart can pass. Across the river, a new road to the British frontier will open in 1858. For the government it will be a public improvement. For the villages it crosses, another way for the government to reach them.'
   },
   {
     file: 'hindustan',
     title: 'Hindustan · Village',
     earlier: 'Villagers gather beside earthen houses and a roadside well.',
     later: 'Loaded carts and travellers follow a rutted track past the same well.',
-    earlierNote: 'At the village well, water came up by rope and bucket. Families worked the land with animal power and met obligations to local revenue holders. This rural scene evokes the north Indian countryside, where the demands of distant courts reached people through the next harvest.',
-    laterNote: 'Here a loaded cart suggests how little a family could take onto the road. In places such as Awadh, annexed in 1856, Company revenue changes unsettled village ties and helped feed the uprising. Fighting made those familiar roads routes of flight as well as trade.'
+    earlierNote: 'Beside the well, the day is measured in buckets and in what a pair of bullocks can pull. This is an imagined north Indian village. In nearby Awadh, Shuja ud-Daula has just regained his dominions after Buxar by agreeing to a heavy indemnity. In the coming seasons his officials and landholders will still look to harvests for the money that keeps his government going. A family can be relieved that the armies have passed and still dread the arrival of a revenue demand.',
+    laterNote: 'The well is where it was. On the road, a cart carries whatever could be packed. In Awadh, the Company annexed the kingdom in 1856 and remade its revenue settlements. This year soldiers and landholders joined a revolt that put much of the countryside beyond Company control. Even in December the outcome is unsettled. British troops will retake Lucknow in March, and fighting will continue outside it. The road may lead towards shelter, but a loaded cart tells you how much had to be left behind.'
   },
   {
     file: 'hyderabad',
     title: 'Hyderabad',
     earlier: 'A crowded bazaar stretches toward the Charminar.',
     later: 'Uniformed men and carts share the street below the Charminar.',
-    earlierNote: 'Under Nizam Ali Khan, Hyderabad was again the seat of the Asaf Jahi court. Around the Charminar, jewellers, textile sellers and carriers lived by the traffic of a capital. A cart and a pair of shoulders could keep a shop supplied for another day.',
-    laterNote: 'The bazaar still hums under the Charminar, with uniformed men now in the frame. The Company had taken control of Berar’s revenues in 1853 to pay for troops. The Nizam and Salar Jung stood by the alliance when rebels attacked the British Residency in July.'
+    earlierNote: 'The Charminar rises above jewellery stalls and crowds. Nizam Ali Khan has made Hyderabad his capital, and the people who provision a court are busy below. Far away at Allahabad, Shah Alam has granted the Company claims to the Northern Circars, along the Nizam’s coast. In 1766 the Nizam will come to terms with the Company and accept a promise of military aid. The merchants at these stalls know how to judge a bargain. This one will take generations to reckon.',
+    laterNote: 'Uniformed men pass the stalls beneath the Charminar. The Nizam still reigns, but decades of alliance have brought a British Residency, a subsidiary force and, in 1853, the assignment of Berar’s revenues to pay for troops. In July, Turrebaz Khan and his followers attacked the Residency. Afzal ud-Daula and his minister Salar Jung stood by the British, and the attack failed. In 1860 a new treaty will cancel the Nizam’s debt while the Berar arrangement survives. Down here, thankfulness that the bazaar is open may sit beside bitterness over who was arrested.'
   },
   {
     file: 'lahore',
     title: 'Lahore',
     earlier: 'Market stalls crowd the space in front of a mosque.',
     later: 'A wider square opens before the mosque, with a press sign at one side.',
-    earlierNote: 'Sikh chiefs had taken Lahore from Afghan control that year. Below the mosque, small traders and craftspeople worked from crowded stalls. News of who held the city could travel through that market as quickly as a voice could carry.',
-    laterNote: 'The press sign marks a new trade in a city annexed by the Company in 1849. Printers and readers made a market for newspapers, while British officers disarmed Indian troops at nearby Mian Mir in May 1857. The same year brought more news to print and closer scrutiny of what could be printed.'
+    earlierNote: 'Awning cloth hangs low over the vendors below the mosque. This year Sikh chiefs have taken Lahore from Afghan rule and divided authority among themselves. Another campaign by Ahmad Shah Abdali is still to come, but after his last invasion in 1767 the chiefs will retain their hold. A shopkeeper can lay out his stock again. Whether he dares leave it under the awning overnight is another question.',
+    laterNote: 'A printing press has a sign in the square. The city that passed from Sikh chiefs to Ranjit Singh has been ruled by the Company since the annexation of Punjab in 1849. Last May, John Lawrence’s government disarmed Indian regiments at Mian Mir. Now there are more newspapers to read, and this year’s licensing law gives officials greater power over their printers. The Crown will inherit Lahore in 1858. A year later work will begin on a railway. How swiftly news and troops will travel, and how differently that prospect will sound to the people who read it.'
   },
   {
     file: 'pondicherry',
     title: 'Pondicherry',
     earlier: 'A yellow shuttered building overlooks a street with unfinished masonry.',
     later: 'Newspaper readers sit opposite the same yellow building and a textile shop.',
-    earlierNote: 'France had recovered Pondicherry that year, four years after the British demolished much of the town. Tamil traders, labourers and artisans helped bring the streets back to life. The exposed brick in the scene catches something of how slowly a town can return.',
-    laterNote: 'A newspaper opens at the café table and a textile sign overlooks a working street. French rule had been restored for good in 1816, giving the coastal enclave decades to rebuild. Tamil merchants and workers sustained its trade, and print carried news into its daily life.'
+    earlierNote: 'Exposed brick shows through the street scene. The British took Pondicherry in 1761 and pulled much of it down. France has just recovered the town, and Governor Law de Lauriston has a port to rebuild. Plans for new walls will follow, with work beginning in 1768. The slower task belongs to the Tamil masons, traders and labourers who have to make a living here while the town goes up around them. An open stall is the beginning of a return.',
+    laterNote: 'At the café table a newspaper opens under the French shutters. France has held the town again since 1816, while British power spread across its hinterland. The harbour has found another trade since France abolished slavery in its colonies. Recruiters send Indian workers overseas under indenture. The French administration will draw up new rules for carrying them to Guadeloupe and Martinique in 1858. There is time to linger over a newspaper in this street. At the waterfront, some families are saying goodbye.'
   },
   {
     file: 'pune',
     title: 'Pune',
     earlier: 'Vendors, shoppers and a bullock cart fill a lane beside a small temple.',
     later: 'Printed notices and uniformed men appear in the lane beside the temple.',
-    earlierNote: 'Under Peshwa Madhavrao I, Pune was a centre of Maratha power. The court supported soldiers, scribes and craftspeople, while bullock carts brought food and cloth into the lanes. Around the temple, the needs of a capital were paid for in small transactions.',
-    laterNote: 'The temple still overlooks the market, but the soldiers and printed notices belong to Company rule. The defeat of the Peshwa in 1818 took away court patronage, and the old city lost population. The cantonment drew a new economy of soldiers, servants and suppliers.'
+    earlierNote: 'Women pause by the vegetable baskets, and behind them the bullock cart takes up most of the lane. Peshwa Madhavrao governs from Pune, rebuilding Maratha power after Panipat. Even this December there is talk of another move against Haidar Ali. Madhavrao will bargain with the Nizam in 1766 and lead an army south in 1767. The noise of buyers at the temple corner belongs to a city confident enough to send armies out, and full of households that will wait for their men to come back.',
+    laterNote: 'A printed notice is pinned up near the old temple. The court that once employed Pune’s soldiers, scribes and artisans disappeared with the defeat of the Peshwa in 1818. The old city lost people, while the Company cantonment drew troops and suppliers. The year of revolt has passed without the Peshwa’s return. Next June a train will reach Pune from Khandala. For those with goods to carry it will be a new chance. For families who remember the court, the red coats in the lane already tell them how far the old capital has gone.'
   },
   {
     file: 'srirangapatnam',
     title: 'Srirangapatnam',
     earlier: 'A dense settlement fills the walls of a riverside fort.',
     later: 'Open ground and scattered buildings fill much of the same fort enclosure.',
-    earlierNote: 'Within the Kaveri’s bends, ramparts sheltered Haidar Ali’s capital. Soldiers, traders and temple pilgrims passed through its gates. The river and the walls were part of the town’s defence, and a crowded town depended on the protection they offered.',
-    laterNote: 'The walls enclose stretches of open ground. Company forces took the fort in 1799, killing Tipu Sultan, and the restored Wodeyar court moved to Mysore. With the court went work and patronage. The temple still had its pilgrims, but the island had lost the daily traffic of a capital.'
+    earlierNote: 'The river bends around a fort full of roofs. Inside those walls Haidar Ali rules Mysore in the name of a Wodeyar. Soldiers, artisans and pilgrims use the same gate. Next year Haidar will campaign on the Malabar coast, and in 1767 war will open against the Company. For those sleeping behind the ramparts there is comfort in the breadth of the river. Everything a capital needs, from provisions to recruits, must still come across it.',
+    laterNote: 'Look how much ground lies bare inside the walls. In 1799 Company troops breached the fort and Tipu Sultan died in the fighting. The restored Wodeyar court moved to Mysore, and the British garrison eventually went to Bangalore. The island lost the people and work that a court and an army bring. In December 1857 the temple still draws pilgrims. The island is under British control, and Commissioner Cubbon administers the wider kingdom for the Company. The Crown will inherit that authority next year. The river still has a town to go round, and no capital left to defend.'
   }
 ];
