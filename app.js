@@ -36,7 +36,7 @@ function updateModernSlider() {
 
 function setScene(index) {
   const scene = scenes[index];
-  const modernYear = scene.modernYear ?? 2026;
+  const modernYear = 2026;
   select.value = index;
   earlier.src = 'images/' + encodeURIComponent(scene.file + ' 1765.jpg');
   later.src = 'images/' + encodeURIComponent(scene.file + ' 1857.jpg');

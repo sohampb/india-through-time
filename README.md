@@ -1,6 +1,6 @@
 # India Through Time
 
-A static comparison site covering 15 scenes in 1765, 1857 and the modern era. The modern Hindustan image is dated 2006 in the supplied filename. The other modern images are dated 2026. Each scene has notes for December 1765, December 1857 and 2026. The Hindustan note uses the 2006 village image as a starting point for a reflection on rural life in 2026. The notes use details in the supplied images to evoke the period and draw on the sources below for historical context. The figures in the images and their possible reactions are interpretive, while named events and changes of rule provide the chronology.
+A static comparison site covering 15 scenes in 1765, 1857 and 2026. Each scene has notes for December 1765, December 1857 and 2026. The notes use details in the supplied images to evoke the period and draw on the sources below for historical context. The figures in the images and their possible reactions are interpretive, while named events and changes of rule provide the chronology.
 
 Open `index.html` in a browser. No build or dependencies are required. To run over HTTP, use `python3 -m http.server 8000` from the repository and open `http://localhost:8000`.
 

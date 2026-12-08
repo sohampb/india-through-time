@@ -91,14 +91,13 @@ const scenes = [
   },
   {
     file: 'hindustan',
-    modernYear: 2006,
     modern: 'Villagers, a bicycle and a motorbike share the lane beside the well.',
     title: 'Hindustan · Village',
     earlier: 'Villagers gather beside earthen houses and a roadside well.',
     later: 'Loaded carts and travellers follow a rutted track past the same well.',
     earlierNote: 'Beside the well, the day is measured in buckets and in what a pair of bullocks can pull. This is an imagined north Indian village. In nearby Awadh, Shuja ud-Daula has just regained his dominions after Buxar by agreeing to a heavy indemnity. In the coming seasons his officials and landholders will still look to harvests for the money that keeps his government going. A family can be relieved that the armies have passed and still dread the arrival of a revenue demand.',
     laterNote: 'The well is where it was. On the road, a cart carries whatever could be packed. In Awadh, the Company annexed the kingdom in 1856 and remade its revenue settlements. This year soldiers and landholders joined a revolt that put much of the countryside beyond Company control. Even in December the outcome is unsettled. British troops will retake Lucknow in March, and fighting will continue outside it. The road may lead towards shelter, but a loaded cart tells you how much had to be left behind.',
-    modernNote: 'The village image is labelled 2006. A bicycle and a motorbike share the lane beside the well. By 2026, piped water has reached many more rural households through the Jal Jeevan Mission. A reliable tap can give back the hours it took to fetch water. The hopeful thing is the time saved. The ache is remembering how much work was taken for granted when the well was the only place to go.'
+    modernNote: 'A bicycle and a motorbike share the lane beside the old well. By 2026, the Jal Jeevan Mission has brought piped water to many more rural homes. A tap that runs reliably can give a family back hours once spent carrying water. The well is still there in the picture. Looking at it, you can be glad for the time a tap gives back and wish someone had counted those hours sooner.'
   },
   {
     file: 'hyderabad',
