@@ -10,6 +10,7 @@ const modern = document.querySelector('#image-modern');
 const title = document.querySelector('#scene-title');
 const noteEarlier = document.querySelector('#note-earlier');
 const noteLater = document.querySelector('#note-later');
+const noteModern = document.querySelector('#note-modern');
 const count = document.querySelector('#scene-count');
 const previous = document.querySelector('#previous');
 const next = document.querySelector('#next');
@@ -48,6 +49,7 @@ function setScene(index) {
   title.textContent = scene.title;
   noteEarlier.textContent = scene.earlierNote;
   noteLater.textContent = scene.laterNote;
+  noteModern.textContent = scene.modernNote;
   count.textContent = (index + 1) + ' of ' + scenes.length;
   slider.value = 50;
   modernSlider.value = 0;

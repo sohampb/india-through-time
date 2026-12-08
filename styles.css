@@ -298,8 +298,8 @@ figcaption {
 h2 { margin: 0; font: 1.8rem/1.12 var(--display); letter-spacing: -0.03em; }
 .era-notes {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1.25rem clamp(1.25rem, 4vw, 3.5rem);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem clamp(1.25rem, 3vw, 2.5rem);
   margin-top: 0.9rem;
 }
 
@@ -308,12 +308,12 @@ h2 { margin: 0; font: 1.8rem/1.12 var(--display); letter-spacing: -0.03em; }
 
 @media (max-width: 54rem) {
   .shell { width: calc(100% - 2rem); }
+  .era-notes { grid-template-columns: minmax(0, 1fr); }
 }
 
 @media (max-width: 38rem) {
   .controls { flex-direction: column; align-items: stretch; gap: 0.35rem; padding-bottom: 0.55rem; }
   .scene-picker { width: 100%; }
-  .era-notes { grid-template-columns: minmax(0, 1fr); }
 }
 
 @media (forced-colors: active) {
